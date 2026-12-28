@@ -1,0 +1,40 @@
+{"q": "Someone stole my credit card and went shopping. How much do I have to pay?", "gold": ["BA-627.33(1)"]}
+{"q": "The thief used my PIN. Does that automatically make it my fault?", "gold": ["BA-627.33(3)"]}
+{"q": "Can my bank raise my credit card limit without asking me?", "gold": ["BA-627.32(1)"]}
+{"q": "How many days do I get to pay my credit card bill after the statement period ends?", "gold": ["BA-627.34(2)"]}
+{"q": "If I pay my card off in full every month, can they still charge me interest on what I bought?", "gold": ["BA-627.34(4)"]}
+{"q": "I owe money at two different rates on one card. Which part does my extra payment go to?", "gold": ["BA-627.35(1)"]}
+{"q": "Can a bank refuse to open an account for me because I went bankrupt?", "gold": ["BA-627.18(2)"]}
+{"q": "Do I need to put money in to open a bank account?", "gold": ["BA-627.17(4)"]}
+{"q": "What ID do I need to open a bank account in person?", "gold": ["BA-627.17(1)"]}
+{"q": "The bank said no to opening my account. Do they have to give me that in writing?", "gold": ["BA-627.19"]}
+{"q": "Can the bank force me to buy its insurance to get a mortgage?", "gold": ["BA-627.04"]}
+{"q": "Can my gift card expire?", "gold": ["BA-627.38"]}
+{"q": "Can they charge monthly fees on a prepaid card I just activated?", "gold": ["BA-627.39"]}
+{"q": "Will my bank warn me when my balance gets low?", "gold": ["BA-627.13(1)"]}
+{"q": "Is my bank allowed to call my boss about my debt over and over?", "gold": ["BA-627.37"]}
+{"q": "Can I pay off my car loan early without a penalty?", "gold": ["BA-627.28(3)"]}
+{"q": "How much notice does the bank have to give before raising my account fees?", "gold": ["BA-627.72(1)"]}
+{"q": "How long does a bank keep a record of my complaint?", "gold": ["BA-627.44"]}
+{"q": "Can a bank lie in its ads?", "gold": ["BA-627.14"]}
+{"q": "Can the bank charge me to cash a Government of Canada cheque?", "gold": ["BA-627.26(1)"]}
+{"q": "I deposited a cheque with a teller. How much of it can I take out right away?", "gold": ["BA-627.22"]}
+{"q": "How long can a bank take to deal with my complaint?", "gold": ["BA-627.43(1)", "FCPF-14"]}
+{"q": "How big a government cheque will a bank cash for me if I'm not a customer?", "gold": ["BA-627.25(1)", "FCPF-10"]}
+{"q": "My mortgage is about to renew. Can the bank raise the cost while I'm still deciding?", "gold": ["BA-627.31", "FCPF-12(1)"]}
+{"q": "How long after getting my renewal information does my mortgage renewal actually kick in?", "gold": ["BA-627.31", "FCPF-12(2)"]}
+{"q": "If I cancel my new chequing account, do I get the fees back?", "gold": ["BA-627.11(2)", "FCPF-5(2)"]}
+{"q": "I cancelled the add-on insurance on my credit card. When does it have to stop?", "gold": ["BA-627.11(2)", "FCPF-7(2)"]}
+{"q": "What's the most a bank can charge me for a bounced payment?", "gold": ["FCPF-10.1(1)"]}
+{"q": "Can I be charged a bounced payment fee twice in one day?", "gold": ["FCPF-10.1(2)"]}
+{"q": "If the bank won't renew my mortgage, when do they have to tell me?", "gold": ["FCPF-46(2)"]}
+{"q": "If a contract says I owe interest but gives no rate, what rate applies?", "gold": ["IA-3"]}
+{"q": "Can I get out of a ten year mortgage after five years?", "gold": ["IA-10(1)"]}
+{"q": "Can they charge a higher interest rate because I'm behind on my mortgage?", "gold": ["IA-8(1)"]}
+{"q": "How long does a company have to answer when I ask for my personal data?", "gold": ["PIPEDA-8(3)"]}
+{"q": "Can a company charge me to see my own information?", "gold": ["PIPEDA-8(6)"]}
+{"q": "Can I change my mind after agreeing to let a company use my data?", "gold": ["PIPEDA-Sch1-4.3.8"]}
+{"q": "A company got hacked and my data leaked. Do they have to tell me?", "gold": ["PIPEDA-10.1(3)"]}
+{"q": "How quickly must I be told about a data breach?", "gold": ["PIPEDA-10.1(6)"]}
+{"q": "What fine can a company get for hiding a data breach?", "gold": ["PIPEDA-28"]}
+{"q": "Can a store refuse to serve me unless I hand over more personal details than it needs?", "gold": ["PIPEDA-Sch1-4.3.3"]}

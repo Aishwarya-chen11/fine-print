@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fine Print</title>
+<style>
+:root{--ink:#211a44;--gold:#ffc83d;--violet:#5534e0;--soft:#5d5779}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:1.08rem/1.6 Figtree,system-ui,sans-serif}
+header{background:var(--gold);padding:3rem 1.5rem 2.5rem}main,header>div{max-width:46rem;margin:0 auto}main{padding:1.5rem 1.5rem 4rem}
+h1{font-size:clamp(2.3rem,7vw,3.6rem);line-height:1.05;margin:0 0 .6rem;letter-spacing:-.02em}header p{margin:0;font-size:1.15rem;max-width:36rem}
+form{display:flex;gap:.6rem;margin:1.5rem 0 0}input{flex:1;min-width:0;font:inherit;padding:.8rem 1rem;border:2px solid var(--ink);border-radius:.6rem;background:#fff;color:inherit}
+button{font:inherit;font-weight:700;border:2px solid var(--ink);border-radius:.6rem;padding:.6rem 1rem;background:#fff;color:var(--ink);cursor:pointer}
+form button{background:var(--ink);color:#fff}button:hover{background:var(--violet);color:#fff}button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.try{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.75rem}.try button{font-weight:500;font-size:1rem;padding:.4rem .8rem}
+article{border-top:2px solid var(--ink);padding:1.1rem 0}article p{margin:0 0 .6rem;font-weight:600}
+blockquote{margin:0 0 .6rem;padding:.6rem .9rem;background:#efeaff}a{color:var(--violet)}.note{color:var(--soft);font-size:.96rem}
+</style></head><body>
+<header><div><h1>Fine Print</h1><p>I read Canada's banking and privacy rules so you don't have to. Ask me something, and I'll show you exactly where it says so.</p>
+<form id="f"><input id="q" aria-label="Your question" placeholder="Can my gift card expire?" maxlength="300" required minlength="3"><button>Ask</button></form></div></header>
+<main><div class="try" id="t"></div><div id="o" aria-live="polite"></div>
+<p class="note">This is a learning project, not legal advice. The law text comes from Justice Canada and isn't the official version. Please don't type personal details.</p></main>
+<script>
+const $=i=>document.getElementById(i),out=$('o');
+const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+['Someone used my credit card. What do I owe?','Can my bank call my boss about a debt?','How long can they take to answer my complaint?'].forEach(q=>{const b=el('button',q);b.onclick=()=>{$('q').value=q;$('f').requestSubmit()};$('t').append(b)});
+$('f').onsubmit=async e=>{e.preventDefault();const b=e.submitter||$('f').querySelector('button');b.disabled=true;out.replaceChildren(el('p','Reading the small print…'));
+ try{const r=await fetch('ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({question:$('q').value})}),d=await r.json();
+  if(!r.ok)throw Error(typeof d.detail==='string'?d.detail:'That question didn\'t work. Try making it 3 to 300 characters.');
+  out.replaceChildren();if(d.mode==='search')out.append(el('p','The AI part is switched off, so here are the closest passages I found.'));
+  if(!d.known)out.append(el('p',d.message));
+  d.claims.forEach(c=>{const a=el('article','');const l=el('a',c.cite);l.href=c.url;a.append(el('p',c.text),el('blockquote',c.quote),l);out.append(a)});
+ }catch(x){out.replaceChildren(el('p',x.message))}finally{b.disabled=false}};
+</script></body></html>

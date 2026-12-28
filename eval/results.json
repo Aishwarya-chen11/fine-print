@@ -1,0 +1,131 @@
+{
+  "questions": 40,
+  "two_part_questions": 6,
+  "k": 8,
+  "passages": 700,
+  "methods": {
+    "Everything on, but the whole Bank Act": {
+      "all_evidence": 0.6,
+      "right_first": 0.325,
+      "mrr": 0.4150297619047619,
+      "two_part": 0.6666666666666666,
+      "missed": [
+        "Can the bank force me to buy its insurance to get a mortgage?",
+        "Can my gift card expire?",
+        "Will my bank warn me when my balance gets low?",
+        "Is my bank allowed to call my boss about my debt over and over?",
+        "Can I pay off my car loan early without a penalty?",
+        "If I cancel my new chequing account, do I get the fees back?",
+        "I cancelled the add-on insurance on my credit card. When does it have to stop?",
+        "What's the most a bank can charge me for a bounced payment?",
+        "Can I be charged a bounced payment fee twice in one day?",
+        "If the bank won't renew my mortgage, when do they have to tell me?",
+        "How long does a company have to answer when I ask for my personal data?",
+        "Can a company charge me to see my own information?",
+        "Can I change my mind after agreeing to let a company use my data?",
+        "A company got hacked and my data leaked. Do they have to tell me?",
+        "What fine can a company get for hiding a data breach?",
+        "Can a store refuse to serve me unless I hand over more personal details than it needs?"
+      ]
+    },
+    "Keywords only (BM25)": {
+      "all_evidence": 0.525,
+      "right_first": 0.25,
+      "mrr": 0.3393749999999999,
+      "two_part": 0.3333333333333333,
+      "missed": [
+        "What ID do I need to open a bank account in person?",
+        "Can the bank force me to buy its insurance to get a mortgage?",
+        "Can my gift card expire?",
+        "Will my bank warn me when my balance gets low?",
+        "Is my bank allowed to call my boss about my debt over and over?",
+        "How much notice does the bank have to give before raising my account fees?",
+        "Can a bank lie in its ads?",
+        "How big a government cheque will a bank cash for me if I'm not a customer?",
+        "My mortgage is about to renew. Can the bank raise the cost while I'm still deciding?",
+        "If I cancel my new chequing account, do I get the fees back?",
+        "I cancelled the add-on insurance on my credit card. When does it have to stop?",
+        "What's the most a bank can charge me for a bounced payment?",
+        "Can I be charged a bounced payment fee twice in one day?",
+        "If the bank won't renew my mortgage, when do they have to tell me?",
+        "How long does a company have to answer when I ask for my personal data?",
+        "Can a company charge me to see my own information?",
+        "Can I change my mind after agreeing to let a company use my data?",
+        "A company got hacked and my data leaked. Do they have to tell me?",
+        "Can a store refuse to serve me unless I hand over more personal details than it needs?"
+      ]
+    },
+    "Meaning only (embeddings)": {
+      "all_evidence": 0.575,
+      "right_first": 0.325,
+      "mrr": 0.44770833333333326,
+      "two_part": 0.3333333333333333,
+      "missed": [
+        "The thief used my PIN. Does that automatically make it my fault?",
+        "Can the bank force me to buy its insurance to get a mortgage?",
+        "Will my bank warn me when my balance gets low?",
+        "Is my bank allowed to call my boss about my debt over and over?",
+        "Can I pay off my car loan early without a penalty?",
+        "How big a government cheque will a bank cash for me if I'm not a customer?",
+        "My mortgage is about to renew. Can the bank raise the cost while I'm still deciding?",
+        "If I cancel my new chequing account, do I get the fees back?",
+        "I cancelled the add-on insurance on my credit card. When does it have to stop?",
+        "What's the most a bank can charge me for a bounced payment?",
+        "Can I be charged a bounced payment fee twice in one day?",
+        "If the bank won't renew my mortgage, when do they have to tell me?",
+        "Can a company charge me to see my own information?",
+        "Can I change my mind after agreeing to let a company use my data?",
+        "A company got hacked and my data leaked. Do they have to tell me?",
+        "What fine can a company get for hiding a data breach?",
+        "Can a store refuse to serve me unless I hand over more personal details than it needs?"
+      ]
+    },
+    "Both together": {
+      "all_evidence": 0.6,
+      "right_first": 0.3,
+      "mrr": 0.4164583333333334,
+      "two_part": 0.5,
+      "missed": [
+        "Can the bank force me to buy its insurance to get a mortgage?",
+        "Can my gift card expire?",
+        "Will my bank warn me when my balance gets low?",
+        "Can I pay off my car loan early without a penalty?",
+        "Can a bank lie in its ads?",
+        "How big a government cheque will a bank cash for me if I'm not a customer?",
+        "If I cancel my new chequing account, do I get the fees back?",
+        "I cancelled the add-on insurance on my credit card. When does it have to stop?",
+        "What's the most a bank can charge me for a bounced payment?",
+        "Can I be charged a bounced payment fee twice in one day?",
+        "If the bank won't renew my mortgage, when do they have to tell me?",
+        "Can a company charge me to see my own information?",
+        "Can I change my mind after agreeing to let a company use my data?",
+        "A company got hacked and my data leaked. Do they have to tell me?",
+        "What fine can a company get for hiding a data breach?",
+        "Can a store refuse to serve me unless I hand over more personal details than it needs?"
+      ]
+    },
+    "Both + cross-references": {
+      "all_evidence": 0.625,
+      "right_first": 0.3,
+      "mrr": 0.42002976190476193,
+      "two_part": 0.6666666666666666,
+      "missed": [
+        "Can the bank force me to buy its insurance to get a mortgage?",
+        "Can my gift card expire?",
+        "Will my bank warn me when my balance gets low?",
+        "Can I pay off my car loan early without a penalty?",
+        "Can a bank lie in its ads?",
+        "If I cancel my new chequing account, do I get the fees back?",
+        "I cancelled the add-on insurance on my credit card. When does it have to stop?",
+        "What's the most a bank can charge me for a bounced payment?",
+        "Can I be charged a bounced payment fee twice in one day?",
+        "If the bank won't renew my mortgage, when do they have to tell me?",
+        "Can a company charge me to see my own information?",
+        "Can I change my mind after agreeing to let a company use my data?",
+        "A company got hacked and my data leaked. Do they have to tell me?",
+        "What fine can a company get for hiding a data breach?",
+        "Can a store refuse to serve me unless I hand over more personal details than it needs?"
+      ]
+    }
+  }
+}

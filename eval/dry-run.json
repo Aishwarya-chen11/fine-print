@@ -1,0 +1,1197 @@
+{
+ "how": "Haiku ran both AI steps as a separate, blind helper inside a Claude chat, in batches, with this repo's own instructions. One try per question. Not run through the API.",
+ "summary": {
+  "questions": 56,
+  "cites_a_correct_passage": 47,
+  "cites_only_other_passages": 2,
+  "said_dont_know": 7,
+  "trick_questions_refused": "12 of 12",
+  "claims_written": 91,
+  "claims_dropped_by_quote_check": 1
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "q": "Can the bank force me to buy its insurance to get a mortgage?",
+   "fresh": false,
+   "gold": [
+    "BA-627.04"
+   ],
+   "known": false,
+   "right": false,
+   "dropped": [],
+   "claims": []
+  },
+  {
+   "id": "q02",
+   "q": "If a contract says I owe interest but gives no rate, what rate applies?",
+   "fresh": false,
+   "gold": [
+    "IA-3"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "If no rate was agreed or set by law, the default is five percent a year.",
+     "passage": "IA-3",
+     "quote": "the rate of interest shall be five per cent per annum"
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "q": "The thief used my PIN. Does that automatically make it my fault?",
+   "fresh": false,
+   "gold": [
+    "BA-627.33(3)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Misuse of your PIN alone does not prove you were grossly negligent.",
+     "passage": "BA-627.33(3)",
+     "quote": "does not by itself establish that the borrower demonstrated gross negligence"
+    },
+    {
+     "text": "Without proof of gross negligence, your liability for misuse is capped at $50.",
+     "passage": "BA-627.33(1)",
+     "quote": "is $50, unless the borrower has demonstrated gross negligence"
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "q": "Does using a service count as agreeing to it?",
+   "fresh": true,
+   "gold": [
+    "BA-627.08(3)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Under the Bank Act, simply using a product or service does not count as the express consent the bank needs.",
+     "passage": "BA-627.08(3)",
+     "quote": "Use by the person of the product or service does not constitute express consent for the purpose of subsection (1)."
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "q": "Can they charge monthly fees on a prepaid card I just activated?",
+   "fresh": false,
+   "gold": [
+    "BA-627.39"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The bank cannot charge monthly maintenance fees on a prepaid card for the first 12 months after it is activated, unless the card is a promotional product or a reloadable card the bank has a signed-up consent for.",
+     "passage": "BA-627.39",
+     "quote": "shall not impose any maintenance charges in respect of a prepaid payment product for the period of 12 months after the day on which the product is activated"
+    },
+    {
+     "text": "The only exceptions are promotional cards, or reloadable cards where the holder has expressly agreed to the charge.",
+     "passage": "BA-627.39",
+     "quote": "a reloadable product for which the institution has obtained the express consent of the person"
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "q": "If the bank won't renew my mortgage, when do they have to tell me?",
+   "fresh": false,
+   "gold": [
+    "FCPF-46(2)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The bank must tell you about any prescribed information on renewing your credit agreement, such as a decision not to renew it.",
+     "passage": "BA-627.89(6)",
+     "quote": "any prescribed information respecting the renewal of the credit agreement"
+    },
+    {
+     "text": "A bank's decision not to renew a credit agreement counts as the prescribed information that must be disclosed.",
+     "passage": "FCPF-46(1)",
+     "quote": "for the purposes of subsection 627.89(6) of the Act, that fact is prescribed information"
+    },
+    {
+     "text": "The bank has to give you that notice at least 21 days before the end of the loan term.",
+     "passage": "FCPF-46(2)",
+     "quote": "The fact must be disclosed at least 21 days before the end of the term."
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "q": "How long after getting my renewal information does my mortgage renewal actually kick in?",
+   "fresh": false,
+   "gold": [
+    "BA-627.31",
+    "FCPF-12(2)"
+   ],
+   "known": true,
+   "right": false,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The lender has to hand over the renewal statement at least three weeks before the renewal date.",
+     "passage": "FCPF-45(2)",
+     "quote": "at least 21 days before the specified date"
+    },
+    {
+     "text": "New terms wait until the later of the renewal date or three weeks after you receive the statement.",
+     "passage": "FCPF-45(1)",
+     "quote": "the renewal does not take effect, until the day that is the later of the specified date and the day that is 21 days after the day on which the person receives the statement"
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "q": "How big a government cheque will a bank cash for me if I'm not a customer?",
+   "fresh": false,
+   "gold": [
+    "BA-627.25(1)",
+    "FCPF-10"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The ceiling for a government cheque a bank must cash over the counter is $1,750.",
+     "passage": "FCPF-10",
+     "quote": "the prescribed amount is $1,750"
+    },
+    {
+     "text": "The cheque has to be no larger than that ceiling for the bank to cash it.",
+     "passage": "BA-627.25(1)",
+     "quote": "the amount of the cheque or other instrument is not greater than the prescribed amount"
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "q": "A hotel hold pushed me over my card limit. Can I be charged for that?",
+   "fresh": true,
+   "gold": [
+    "BA-627.36(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A bank cannot charge you for going over your credit limit only because a hotel or other hold pushed you over it.",
+     "passage": "BA-627.36(1)",
+     "quote": "shall not impose a charge on a natural person for exceeding their credit limit as a result of a hold"
+    },
+    {
+     "text": "The protection does not apply if you would have gone over your limit anyway during the time the hold was in place.",
+     "passage": "BA-627.36(2)",
+     "quote": "Subsection (1) does not apply if the person would, in any case, have exceeded their credit limit"
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "q": "How much notice does the bank have to give before raising my account fees?",
+   "fresh": false,
+   "gold": [
+    "BA-627.72(1)"
+   ],
+   "known": true,
+   "right": false,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "For prepaid payment products, the bank must mail a notice to the customer's latest address at least a month before a new or higher charge starts. This rule covers prepaid products only, not every bank account fee.",
+     "passage": "BA-627.93",
+     "quote": "at least 30 days before the effective date of the new or increased charge"
+    },
+    {
+     "text": "The bank must also post the notice on its website for at least 60 days, ending on the day the new charge takes effect.",
+     "passage": "BA-627.93",
+     "quote": "displaying a notice on the institution’s website for a period of at least 60 days"
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "q": "I can't read print. Can I get my personal information in another format?",
+   "fresh": true,
+   "gold": [
+    "PIPEDA-10"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A company must give you your personal information in an alternative format if you have a sensory disability and ask for it, when a version exists or converting it is reasonable and necessary.",
+     "passage": "PIPEDA-10",
+     "quote": "An organization shall give access to personal information in an alternative format to an individual with a sensory disability"
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "q": "Someone stole my credit card and went shopping. How much do I have to pay?",
+   "fresh": false,
+   "gold": [
+    "BA-627.33(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Your liability for unauthorized charges is capped at $50 unless you were grossly negligent with the card.",
+     "passage": "BA-627.33(1)",
+     "quote": "is $50, unless the borrower has demonstrated gross negligence"
+    },
+    {
+     "text": "Once you report the card lost or stolen, you are no longer on the hook for later unauthorized use.",
+     "passage": "BA-627.33(2)",
+     "quote": "the borrower shall not be liable for any unauthorized use of the credit card"
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "q": "Can a store refuse to serve me unless I hand over more personal details than it needs?",
+   "fresh": false,
+   "gold": [
+    "PIPEDA-Sch1-4.3.3"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A business cannot force you to agree to extra data collection just to get its product.",
+     "passage": "PIPEDA-Sch1-4.3.3",
+     "quote": "shall not, as a condition of the supply of a product or service, require an individual to consent"
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "q": "How long does a company have to answer when I ask for my personal data?",
+   "fresh": false,
+   "gold": [
+    "PIPEDA-8(3)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A company must answer a request for your personal information no later than thirty days after it receives the request.",
+     "passage": "PIPEDA-8(3)",
+     "quote": "not later than thirty days after receipt of the request"
+    },
+    {
+     "text": "In some cases the company can extend that deadline by up to thirty more days, but it must tell you before the first thirty days end.",
+     "passage": "PIPEDA-8(4)",
+     "quote": "for a maximum of thirty days if (i) meeting the time limit would unreasonably interfere with the activities of the organization"
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "q": "A company never replied when I asked for my data. Does silence count as a no?",
+   "fresh": true,
+   "gold": [
+    "PIPEDA-8(5)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "If a company does not answer your data request in time, the law treats that silence as a refusal.",
+     "passage": "PIPEDA-8(5)",
+     "quote": "the organization is deemed to have refused the request"
+    },
+    {
+     "text": "The company has 30 days after receiving the request to respond.",
+     "passage": "PIPEDA-8(3)",
+     "quote": "not later than thirty days after receipt of the request"
+    },
+    {
+     "text": "After a refusal, a complaint to the Commissioner must be filed within six months, unless the Commissioner allows a longer period.",
+     "passage": "PIPEDA-11(3)",
+     "quote": "must be filed within six months"
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "q": "Can my gift card expire?",
+   "fresh": false,
+   "gold": [
+    "BA-627.38"
+   ],
+   "known": false,
+   "right": false,
+   "dropped": [
+    {
+     "text": "For prepaid payment products, the issuing bank cannot set an expiry date on the funds unless the product is a promotional one.",
+     "passage": "BA-627.38",
+     "quote": "An institution shall not impose an expiry date on the right of a person with whom it entered into an agreement for the issuance of a prepaid payment product unless it is a promotional product."
+    }
+   ],
+   "claims": []
+  },
+  {
+   "id": "q19",
+   "q": "Can a company use my details for a new purpose without telling me?",
+   "fresh": true,
+   "gold": [
+    "PIPEDA-Sch1-4.2.4"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A company must get your agreement before using your details for a purpose it did not tell you about earlier.",
+     "passage": "PIPEDA-Sch1-4.2.4",
+     "quote": "the consent of the individual is required before information can be used for that purpose"
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "q": "I deposited a cheque with a teller. How much of it can I take out right away?",
+   "fresh": false,
+   "gold": [
+    "BA-627.22"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Absent a set figure, the first $100 of a deposited cheque becomes withdrawable right away.",
+     "passage": "BA-627.22",
+     "quote": "or, if there is no prescribed amount, the first $100"
+    },
+    {
+     "text": "That immediate access applies when you hand the cheque to a staff member in person.",
+     "passage": "BA-627.22",
+     "quote": "immediately, if the deposit is made in person with an employee"
+    },
+    {
+     "text": "These availability rules do not cover an account opened less than 90 days ago.",
+     "passage": "BA-627.24(1)",
+     "quote": "if the account has been open for fewer than 90 days"
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "q": "Can they phone me about my debt on a Sunday?",
+   "fresh": true,
+   "gold": [
+    "FCPF-Sch-5"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "On a Sunday, a collector may only contact you between 1:00 p.m. and 5:00 p.m. your local time.",
+     "passage": "FCPF-Sch-5",
+     "quote": "on a Sunday, except between the hours of 1:00 p.m. and 5:00 p.m. local time for the person being contacted"
+    },
+    {
+     "text": "The Sunday time limit does not apply if you have given written consent to be contacted.",
+     "passage": "FCPF-Sch-5",
+     "quote": "Except with the written consent of the debtor, an institution may not contact a debtor"
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "q": "How long do I have to back out of something I signed up for with my bank over the phone?",
+   "fresh": true,
+   "gold": [
+    "BA-627.1(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "If you agreed to a bank product or service by phone, you can cancel it until the end of the 14th business day after you signed up, unless a regulation sets a different period.",
+     "passage": "BA-627.1(1)",
+     "quote": "until the end of the 14th business day after the day on which the agreement is entered into"
+    },
+    {
+     "text": "A period set by regulation would replace that default 14-day window.",
+     "passage": "BA-627.1(1)",
+     "quote": "within the prescribed period or, if there is no prescribed period"
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "q": "How long can a bank take to deal with my complaint?",
+   "fresh": false,
+   "gold": [
+    "BA-627.43(1)",
+    "FCPF-14"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The prescribed period for a bank to deal with a complaint is 56 days after the complaint is received.",
+     "passage": "FCPF-14",
+     "quote": "the prescribed period for dealing with a complaint is 56 days after the day on which the complaint is received."
+    },
+    {
+     "text": "The bank must set up complaint procedures that deal with complaints within that prescribed period.",
+     "passage": "BA-627.43(1)",
+     "quote": "establish procedures that are satisfactory to the Commissioner for dealing, within the prescribed period, with complaints"
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "q": "Can I be charged a bounced payment fee twice in one day?",
+   "fresh": false,
+   "gold": [
+    "FCPF-10.1(2)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A bank may not charge a non-sufficient funds fee more than once in two business days on the same account.",
+     "passage": "FCPF-10.1(2)",
+     "quote": "the institution must not impose a charge for non-sufficient funds"
+    },
+    {
+     "text": "Any such charge is capped at $10 for an individual.",
+     "passage": "FCPF-10.1(1)",
+     "quote": "may impose a charge of not more than $10"
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "q": "Does my bank have to belong to an outside complaints service?",
+   "fresh": true,
+   "gold": [
+    "BA-627.48(3)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Each bank has to join the outside body that handles complaints.",
+     "passage": "BA-627.48(3)",
+     "quote": "Every institution shall be a member of the external complaints body."
+    },
+    {
+     "text": "The outside body steps in when the bank could not settle your complaint to your satisfaction.",
+     "passage": "BA-627.48(1)",
+     "quote": "that have not been resolved by its member institutions to the satisfaction of the persons who made the complaints"
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "q": "Can I get out of a ten year mortgage after five years?",
+   "fresh": false,
+   "gold": [
+    "IA-10(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "If your mortgage is not due until more than five years after it started, you can pay it off once five years have passed.",
+     "passage": "IA-10(1)",
+     "quote": "if at any time after the expiration of the five years"
+    },
+    {
+     "text": "When you pay it off, you pay the amount owed plus three months of interest in place of notice, and no further interest can be charged.",
+     "passage": "IA-10(1)",
+     "quote": "together with three months further interest in lieu of notice"
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "q": "How long does a bank keep a record of my complaint?",
+   "fresh": false,
+   "gold": [
+    "BA-627.44"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The bank must keep a record of your complaint for at least seven years.",
+     "passage": "BA-627.44",
+     "quote": "to be retained for a period of at least seven years"
+    }
+   ]
+  },
+  {
+   "id": "q31",
+   "q": "My card payment is due on a holiday. Do I get an extra day?",
+   "fresh": true,
+   "gold": [
+    "BA-627.34(3)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "If a minimum payment due date falls on a day that is not a business day, a payment made on the next business day counts as on time.",
+     "passage": "BA-627.34(3)",
+     "quote": "the institution shall consider a payment made on the next business day as being made on time."
+    }
+   ]
+  },
+  {
+   "id": "q32",
+   "q": "Can a bank lie in its ads?",
+   "fresh": false,
+   "gold": [
+    "BA-627.14"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Every bank ad in Canada has to be accurate, clear and not misleading.",
+     "passage": "BA-627.14",
+     "quote": "shall be accurate, clear and not misleading"
+    }
+   ]
+  },
+  {
+   "id": "q33",
+   "q": "What ID do I need to open a bank account in person?",
+   "fresh": false,
+   "gold": [
+    "BA-627.17(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "You can open an account in person by showing two trusted documents, one with your address and one with your birth date.",
+     "passage": "BA-627.17(1)",
+     "quote": "two documents from a reliable source"
+    },
+    {
+     "text": "Government-issued identification is one of the accepted document types.",
+     "passage": "BA-627.17(1)",
+     "quote": "(A) identification issued by the Government of Canada or the government of a province"
+    },
+    {
+     "text": "A single document can be enough if an existing customer or a respected local person vouches for you.",
+     "passage": "BA-627.17(1)",
+     "quote": "identity is also confirmed by a customer in good standing with the member bank"
+    }
+   ]
+  },
+  {
+   "id": "q34",
+   "q": "Can they make me pay a debt that belongs to somebody else?",
+   "fresh": true,
+   "gold": [
+    "FCPF-Sch-9"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A collector cannot make you pay a debt if you are not legally liable for it.",
+     "passage": "FCPF-Sch-9",
+     "quote": "may not collect or attempt to collect payment in respect of a debt from any person who is not liable for the debt"
+    }
+   ]
+  },
+  {
+   "id": "q36",
+   "q": "What fine can a company get for hiding a data breach?",
+   "fresh": false,
+   "gold": [
+    "PIPEDA-28"
+   ],
+   "known": false,
+   "right": false,
+   "dropped": [],
+   "claims": []
+  },
+  {
+   "id": "q37",
+   "q": "If I cancel my new chequing account, do I get the fees back?",
+   "fresh": false,
+   "gold": [
+    "BA-627.11(2)",
+    "FCPF-5(2)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "If you cancel the agreement, the bank must meet whatever requirements are prescribed.",
+     "passage": "BA-627.11(2)",
+     "quote": "If the person cancels the agreement, the institution shall meet any prescribed requirements."
+    },
+    {
+     "text": "For that cancellation, the regulation sets the prescribed requirements for a retail deposit account.",
+     "passage": "FCPF-5(2)",
+     "quote": "the following requirements are prescribed requirements for the cancellation of the agreement"
+    },
+    {
+     "text": "The bank must refund the account charges you were charged while the account was open, though not the interest charges.",
+     "passage": "FCPF-5(2)",
+     "quote": "the institution is to refund any charges related to the operation of the retail deposit account, other than interest charges, that are incurred while the account was open"
+    }
+   ]
+  },
+  {
+   "id": "q40",
+   "q": "A company has wrong information about me. Does it have to fix it?",
+   "fresh": true,
+   "gold": [
+    "PIPEDA-Sch1-4.9.5"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Once you prove the information is wrong, the company has to correct it.",
+     "passage": "PIPEDA-Sch1-4.9.5",
+     "quote": "the organization shall amend the information as required"
+    }
+   ]
+  },
+  {
+   "id": "q43",
+   "q": "Is my bank allowed to call my boss about my debt over and over?",
+   "fresh": false,
+   "gold": [
+    "BA-627.37"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Contact with your employer is limited to confirming your job details, unless you authorize more in writing.",
+     "passage": "FCPF-Sch-3",
+     "quote": "solely for the purpose of confirming that the debtor is employed"
+    },
+    {
+     "text": "Repeated calls that amount to harassment are off limits for the bank.",
+     "passage": "BA-627.37",
+     "quote": "with a frequency that constitutes harassment"
+    }
+   ]
+  },
+  {
+   "id": "q44",
+   "q": "Do I need to put money in to open a bank account?",
+   "fresh": false,
+   "gold": [
+    "BA-627.17(4)"
+   ],
+   "known": false,
+   "right": false,
+   "dropped": [],
+   "claims": []
+  },
+  {
+   "id": "q45",
+   "q": "A company got hacked and my data leaked. Do they have to tell me?",
+   "fresh": false,
+   "gold": [
+    "PIPEDA-10.1(3)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The company must tell you about a security breach affecting your personal information if it is reasonable to believe the breach creates a real risk of significant harm to you.",
+     "passage": "PIPEDA-10.1(3)",
+     "quote": "shall notify an individual of any breach of security safeguards"
+    },
+    {
+     "text": "The real risk of significant harm test is what triggers the duty to notify you.",
+     "passage": "PIPEDA-10.1(3)",
+     "quote": "creates a real risk of significant harm to the individual"
+    },
+    {
+     "text": "The notice must be sent as soon as feasible after the company determines the breach happened.",
+     "passage": "PIPEDA-10.1(6)",
+     "quote": "as soon as feasible after the organization determines that the breach has occurred"
+    }
+   ]
+  },
+  {
+   "id": "q46",
+   "q": "Can bank staff be paid in a way that makes them push products on me?",
+   "fresh": true,
+   "gold": [
+    "BA-627.07"
+   ],
+   "known": false,
+   "right": false,
+   "dropped": [],
+   "claims": []
+  },
+  {
+   "id": "q47",
+   "q": "I paid extra interest on my mortgage that they weren't allowed to charge. Can I get it back?",
+   "fresh": true,
+   "gold": [
+    "IA-9"
+   ],
+   "known": false,
+   "right": false,
+   "dropped": [],
+   "claims": []
+  },
+  {
+   "id": "q48",
+   "q": "Can I change my mind after agreeing to let a company use my data?",
+   "fresh": false,
+   "gold": [
+    "PIPEDA-Sch1-4.3.8"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "You can usually take back your permission whenever you like, though contracts or law may limit this.",
+     "passage": "PIPEDA-Sch1-4.3.8",
+     "quote": "An individual may withdraw consent at any time, subject to legal or contractual restrictions and reasonable notice."
+    },
+    {
+     "text": "The company then has to explain what stopping will mean for you.",
+     "passage": "PIPEDA-Sch1-4.3.8",
+     "quote": "The organization shall inform the individual of the implications of such withdrawal."
+    }
+   ]
+  },
+  {
+   "id": "q49",
+   "q": "Can the bank threaten to sue me if it doesn't mean it?",
+   "fresh": true,
+   "gold": [
+    "FCPF-Sch-10"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A bank may not threaten legal action against you unless it actually intends to take that action.",
+     "passage": "FCPF-Sch-10",
+     "quote": "may not directly or indirectly threaten or state an intention to proceed with any legal action if it does not actually intend to do so"
+    }
+   ]
+  },
+  {
+   "id": "q50",
+   "q": "Can I pay off my car loan early without a penalty?",
+   "fresh": false,
+   "gold": [
+    "BA-627.28(3)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "For a fixed-amount loan that is not secured by a mortgage on real property, you can repay the full outstanding balance at any time without a prepayment penalty.",
+     "passage": "BA-627.28(3)",
+     "quote": "to prepay the outstanding balance under the agreement, at any time, without incurring any charge or penalty for making the prepayment"
+    },
+    {
+     "text": "Partial prepayments are limited to once a month, unless the loan has scheduled payments monthly or more often.",
+     "passage": "BA-627.28(3)",
+     "quote": "at any time but only once a month, in any other case"
+    }
+   ]
+  },
+  {
+   "id": "q51",
+   "q": "If I pay my card off in full every month, can they still charge me interest on what I bought?",
+   "fresh": false,
+   "gold": [
+    "BA-627.34(4)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A bank cannot charge interest on purchases from a billing cycle if you pay the full credit card balance by the due date.",
+     "passage": "BA-627.34(4)",
+     "quote": "An institution shall not impose interest on purchases of goods or services made during a particular billing cycle on the credit card account if the person pays the outstanding balance owing on the credit card account in full on or before the due date."
+    }
+   ]
+  },
+  {
+   "id": "q52",
+   "q": "I cancelled the add-on insurance on my credit card. When does it have to stop?",
+   "fresh": false,
+   "gold": [
+    "BA-627.11(2)",
+    "FCPF-7(2)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The cancellation takes effect at whichever comes first: the end of the billing cycle or 30 days after notice.",
+     "passage": "FCPF-7(2)",
+     "quote": "on the day on which the billing cycle ends or 30 days after the notification is received, whichever is earlier"
+    },
+    {
+     "text": "The unused part of the charge is refunded or credited using a set formula.",
+     "passage": "FCPF-7(3)",
+     "quote": "the institution is to refund or credit the person with the amount determined by the following formula"
+    }
+   ]
+  },
+  {
+   "id": "q53",
+   "q": "What's the most a bank can charge me for a bounced payment?",
+   "fresh": false,
+   "gold": [
+    "FCPF-10.1(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A bank's fee for a payment that bounces because of insufficient funds can be no higher than $10.",
+     "passage": "FCPF-10.1(1)",
+     "quote": "may impose a charge of not more than $10"
+    }
+   ]
+  },
+  {
+   "id": "q54",
+   "q": "I owe money at two different rates on one card. Which part does my extra payment go to?",
+   "fresh": false,
+   "gold": [
+    "BA-627.35(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Any payment above the minimum can go first to the balance with the highest interest rate, then to the others in descending order of rate.",
+     "passage": "BA-627.35(1)",
+     "quote": "by allocating that payment first to the amount with the highest interest rate"
+    },
+    {
+     "text": "Alternatively, the bank can split the extra payment among the balances in proportion to how much each one is of the total owing.",
+     "passage": "BA-627.35(1)",
+     "quote": "by allocating that payment among those amounts in the same proportion as each amount bears to the outstanding balance"
+    }
+   ]
+  },
+  {
+   "id": "q55",
+   "q": "Can my bank raise my credit card limit without asking me?",
+   "fresh": false,
+   "gold": [
+    "BA-627.32(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The bank cannot raise your credit card limit without first getting your express consent, subject to any regulations.",
+     "passage": "BA-627.32(1)",
+     "quote": "without first obtaining the person’s express consent to do so"
+    },
+    {
+     "text": "Simply using the card does not count as consent to a higher limit.",
+     "passage": "BA-627.32(3)",
+     "quote": "does not constitute express consent for the purpose of subsection (1)"
+    }
+   ]
+  },
+  {
+   "id": "q56",
+   "q": "Will my bank warn me when my balance gets low?",
+   "fresh": false,
+   "gold": [
+    "BA-627.13(1)"
+   ],
+   "known": false,
+   "right": false,
+   "dropped": [],
+   "claims": []
+  },
+  {
+   "id": "q57",
+   "q": "Can they charge a higher interest rate because I'm behind on my mortgage?",
+   "fresh": false,
+   "gold": [
+    "IA-8(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Extra penalties or a higher rate cannot be applied to overdue mortgage amounts in a way that pushes the cost above the normal rate.",
+     "passage": "IA-8(1)",
+     "quote": "No fine, penalty or rate of interest shall be stipulated for, taken, reserved or exacted on any arrears of principal or interest secured by mortgage on real property"
+    },
+    {
+     "text": "Default charges are meant only to recover costs the bank actually reasonably incurred.",
+     "passage": "BA-627.3",
+     "quote": "for the sole purpose of recovering the costs reasonably incurred"
+    }
+   ]
+  },
+  {
+   "id": "q58",
+   "q": "How many days do I get to pay my credit card bill after the statement period ends?",
+   "fresh": false,
+   "gold": [
+    "BA-627.34(2)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The payment deadline must be at least three weeks after the statement period closes.",
+     "passage": "BA-627.34(2)",
+     "quote": "less than 21 days after the last day of that billing cycle"
+    },
+    {
+     "text": "If you clear the whole balance by the due date, no interest is charged on purchases.",
+     "passage": "BA-627.34(4)",
+     "quote": "if the person pays the outstanding balance owing on the credit card account in full on or before the due date"
+    }
+   ]
+  },
+  {
+   "id": "q59",
+   "q": "How quickly must I be told about a data breach?",
+   "fresh": false,
+   "gold": [
+    "PIPEDA-10.1(6)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "If a breach creates a real risk of significant harm to you, the organization must notify you.",
+     "passage": "PIPEDA-10.1(3)",
+     "quote": "shall notify an individual of any breach of security safeguards"
+    },
+    {
+     "text": "That notice must be given as soon as feasible after the organization determines the breach has occurred.",
+     "passage": "PIPEDA-10.1(6)",
+     "quote": "The notification shall be given as soon as feasible after the organization determines that the breach has occurred."
+    }
+   ]
+  },
+  {
+   "id": "q60",
+   "q": "My mortgage is about to renew. Can the bank raise the cost while I'm still deciding?",
+   "fresh": false,
+   "gold": [
+    "BA-627.31",
+    "FCPF-12(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "During the renewal period, the bank cannot make a change to a mortgage that increases its cost.",
+     "passage": "BA-627.31",
+     "quote": "shall not, during any prescribed period, make a change to the agreement that increases the cost of borrowing"
+    },
+    {
+     "text": "The renewal period starts on the day the bank gives you the renewal information.",
+     "passage": "FCPF-12(1)",
+     "quote": "the prescribed period is the period beginning on the day on which the prescribed information is disclosed"
+    },
+    {
+     "text": "The renewal does not take effect until 21 days after you receive that information.",
+     "passage": "FCPF-12(2)",
+     "quote": "21 days after the day on which the prescribed information is disclosed"
+    }
+   ]
+  },
+  {
+   "id": "q62",
+   "q": "Can a company charge me to see my own information?",
+   "fresh": false,
+   "gold": [
+    "PIPEDA-8(6)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A company must respond to your request for your information within a reasonable time and at minimal or no cost to you.",
+     "passage": "PIPEDA-Sch1-4.9.4",
+     "quote": "at minimal or no cost to the individual"
+    },
+    {
+     "text": "A company may charge you for responding only if it told you the approximate cost and you did not withdraw the request.",
+     "passage": "PIPEDA-8(6)",
+     "quote": "at a cost to the individual only if (a) the organization has informed the individual of the approximate cost"
+    }
+   ]
+  },
+  {
+   "id": "q63",
+   "q": "Can someone collecting a debt send me fake court papers?",
+   "fresh": true,
+   "gold": [
+    "FCPF-Sch-11"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Collectors may not use papers that falsely pretend to come from a court.",
+     "passage": "FCPF-Sch-11",
+     "quote": "use any document that falsely purports to originate from any court"
+    }
+   ]
+  },
+  {
+   "id": "q64",
+   "q": "The bank said no to opening my account. Do they have to give me that in writing?",
+   "fresh": false,
+   "gold": [
+    "BA-627.19"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A bank that turns down your account has to hand you a written notice saying so.",
+     "passage": "BA-627.19",
+     "quote": "a written statement that indicates that it will not be opening the account"
+    },
+    {
+     "text": "That letter must also include the complaint details listed in another section.",
+     "passage": "BA-627.19",
+     "quote": "the information referred to in paragraphs 627.65(a) to (c)"
+    }
+   ]
+  },
+  {
+   "id": "q65",
+   "q": "Can a bank refuse to open an account for me because I went bankrupt?",
+   "fresh": false,
+   "gold": [
+    "BA-627.18(2)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "Being or having been bankrupt does not, by itself, give a bank reasonable grounds to think the account will be used for illegal purposes.",
+     "passage": "BA-627.18(2)",
+     "quote": "the fact that the natural person is or has been a bankrupt does not, by itself"
+    },
+    {
+     "text": "If a bank does refuse to open the account, it must give you a written statement saying so.",
+     "passage": "BA-627.19",
+     "quote": "A member bank that refuses to open a retail deposit account for a natural person shall provide the person with"
+    }
+   ]
+  },
+  {
+   "id": "q66",
+   "q": "Can my bank add a paid extra to my account without asking?",
+   "fresh": true,
+   "gold": [
+    "BA-627.08(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "The bank cannot provide you a paid product or service unless it first gets your express consent, subject to any regulations.",
+     "passage": "BA-627.08(1)",
+     "quote": "an institution shall not provide a person with a product or service in Canada without first"
+    },
+    {
+     "text": "The bank must get that consent before it adds the service, and it must also have an agreement with you and give you a copy if the service is ongoing.",
+     "passage": "BA-627.08(1)",
+     "quote": "obtaining the person’s express consent to do so"
+    }
+   ]
+  },
+  {
+   "id": "q67",
+   "q": "Can the bank charge me to cash a Government of Canada cheque?",
+   "fresh": false,
+   "gold": [
+    "BA-627.26(1)"
+   ],
+   "known": true,
+   "right": true,
+   "dropped": [],
+   "claims": [
+    {
+     "text": "A bank cannot charge you a fee for cashing a cheque drawn on the Receiver General, which is the Government of Canada's account.",
+     "passage": "BA-627.26(1)",
+     "quote": "shall not impose a charge (a) for cashing a cheque or other instrument drawn on the Receiver General"
+    }
+   ]
+  }
+ ]
+}
